@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Vibe Coding — 3D Portfolio</title>
+    <link rel="stylesheet" href="/src/styles.css" />
+  </head>
+  <body>
+    <div id="app">
+      <canvas id="three-canvas"></canvas>
+      <div id="ui-root">
+        <div id="hud">
+          <div id="speedometer">0 km/h</div>
+          <div id="instructions">
+            WASD / Arrow keys to drive • Space to handbrake • R to reset
+          </div>
+        </div>
+
+        <div class="panel" id="panel-about" data-zone="about" aria-hidden="true">
+          <h2>About</h2>
+          <p>I'm a playful 3D experience developer building delightful interactions.</p>
+        </div>
+
+        <div class="panel" id="panel-projects" data-zone="projects" aria-hidden="true">
+          <h2>Projects</h2>
+          <div class="cards">
+            <div class="card">Project One — Interactive Toy UI</div>
+            <div class="card">Project Two — WebGL Experience</div>
+            <div class="card">Project Three — Experimental Tools</div>
+          </div>
+        </div>
+
+        <div class="panel" id="panel-skills" data-zone="skills" aria-hidden="true">
+          <h2>Skills</h2>
+          <div class="icons">
+            <div class="icon">Three.js</div>
+            <div class="icon">Cannon-ES</div>
+            <div class="icon">GSAP</div>
+            <div class="icon">TypeScript</div>
+          </div>
+        </div>
+
+        <div class="panel" id="panel-contact" data-zone="contact" aria-hidden="true">
+          <h2>Contact</h2>
+          <p>Drop me a line: hello@example.com</p>
+        </div>
+
+        <div id="toast" class="hidden"></div>
+      </div>
+    </div>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

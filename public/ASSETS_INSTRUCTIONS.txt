@@ -1,0 +1,7 @@
+Place your static assets in the public/assets/ folder. The app expects (recommended):
+
+- public/assets/engine-loop.mp3   -> looping engine hum
+- public/assets/click.wav         -> ui click
+- public/assets/ambient.mp3       -> background ambient tone
+
+These files are not included here. Add your own audio files and tweak volume/params inside src/ui/SoundManager (or add one).
